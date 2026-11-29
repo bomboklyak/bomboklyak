@@ -10,39 +10,22 @@
 
 ```text
 💬 Programming Languages: 
-JSON                     1 hr 8 mins         ████████████████░░░░░░░░░   63.73 % 
-Go                       39 mins             █████████░░░░░░░░░░░░░░░░   36.27 % 
+Go                       1 hr 10 mins        █████████████████████████   99.53 % 
+GitIgnore file           0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.47 % 
 
 🔥 Editors: 
-OpenCode                 1 hr 4 mins         ███████████████░░░░░░░░░░   59.82 % 
-GoLand                   43 mins             ██████████░░░░░░░░░░░░░░░   40.18 % 
+GoLand                   1 hr 11 mins        █████████████████████████   99.88 % 
+OpenCode                 0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.12 % 
 
 💻 Operating System: 
-Mac                      1 hr 8 mins         ████████████████░░░░░░░░░   63.73 % 
-Windows                  39 mins             █████████░░░░░░░░░░░░░░░░   36.27 % 
+Windows                  39 mins             ██████████████░░░░░░░░░░░   54.87 % 
+Mac                      32 mins             ███████████░░░░░░░░░░░░░░   45.13 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 1 hr 8 mins (63.73%)
-
-✍️ 21 lines written by AI, 45 lines written by hand (31.82% AI-written)
-
-🔤 206,501 Input Tokens, 18,294 Output Tokens
-
-💵 $8.11 Estimated AI Cost This Week
-
-🧠 12 AI Sessions, 27 AI Prompts
-
-Goland                   21 lines            █████████████████████████   100.00 % 
-Qwen                     0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
-
-🔎 AI Coding Insights:
-🧑‍💻 Mostly Hands-On — 31.82% of written lines came from AI
-📝 Concise Prompter — average 29 characters per prompt
-🔁 Iterative Prompter — average 2 prompts per session
-🔍 Hands-On Reviewer — 83.72% of changed lines were hand-edited
+No AI Coding Activity Tracked This Week
 ```
 
 
