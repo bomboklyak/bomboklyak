@@ -10,16 +10,15 @@
 
 ```text
 💬 Programming Languages: 
-Go                       1 hr 46 mins        █████████████████████████   99.69 % 
-GitIgnore file           0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.31 % 
+Go                       2 hrs 6 mins        █████████████████████████   99.74 % 
+GitIgnore file           0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.26 % 
 
 🔥 Editors: 
-GoLand                   1 hr 46 mins        █████████████████████████   99.92 % 
-OpenCode                 0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.08 % 
+GoLand                   2 hrs 6 mins        █████████████████████████   100.00 % 
 
 💻 Operating System: 
-Windows                  1 hr 14 mins        █████████████████░░░░░░░░   69.92 % 
-Mac                      32 mins             ████████░░░░░░░░░░░░░░░░░   30.08 % 
+Windows                  1 hr 34 mins        ███████████████████░░░░░░   74.66 % 
+Mac                      32 mins             ██████░░░░░░░░░░░░░░░░░░░   25.34 % 
 ```
 
 🤖 **AI Coding This Week** 
