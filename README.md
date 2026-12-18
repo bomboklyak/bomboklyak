@@ -10,14 +10,13 @@
 
 ```text
 💬 Programming Languages: 
-Python                   1 hr 45 mins        █████████████████████████   99.75 % 
-GitIgnore file           0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.25 % 
+Python                   1 hr 7 mins         █████████████████████████   100.00 % 
 
 🔥 Editors: 
-PyCharm                  1 hr 45 mins        █████████████████████████   100.00 % 
+PyCharm                  1 hr 7 mins         █████████████████████████   100.00 % 
 
 💻 Operating System: 
-Mac                      1 hr 45 mins        █████████████████████████   100.00 % 
+Mac                      1 hr 7 mins         █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
