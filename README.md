@@ -10,13 +10,17 @@
 
 ```text
 💬 Programming Languages: 
-Python                   1 hr 7 mins         █████████████████████████   100.00 % 
+Python                   2 hrs 14 mins       █████████████████████░░░░   84.69 % 
+JSON                     13 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.22 % 
+Text                     6 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   03.89 % 
+CSV                      3 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.11 % 
+CSV/TSV                  1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   01.10 % 
 
 🔥 Editors: 
-PyCharm                  1 hr 7 mins         █████████████████████████   100.00 % 
+PyCharm                  2 hrs 38 mins       █████████████████████████   100.00 % 
 
 💻 Operating System: 
-Mac                      1 hr 7 mins         █████████████████████████   100.00 % 
+Mac                      2 hrs 38 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
