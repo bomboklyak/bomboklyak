@@ -10,38 +10,37 @@
 
 ```text
 💬 Programming Languages: 
-Python                   1 hr 11 mins        ████████████████░░░░░░░░░   62.00 % 
-Other                    17 mins             ████░░░░░░░░░░░░░░░░░░░░░   14.75 % 
-JSON                     13 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.21 % 
-Text                     8 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   07.66 % 
-CSV                      3 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.87 % 
+Other                    49 mins             ████████████████░░░░░░░░░   62.78 % 
+Python                   24 mins             ████████░░░░░░░░░░░░░░░░░   31.23 % 
+Text                     4 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   06.00 % 
 
 🔥 Editors: 
-PyCharm                  1 hr 46 mins        ███████████████████████░░   91.79 % 
-OpenCode                 9 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   08.21 % 
+PyCharm                  1 hr 3 mins         ████████████████████░░░░░   80.11 % 
+OpenCode                 15 mins             █████░░░░░░░░░░░░░░░░░░░░   19.89 % 
 
 💻 Operating System: 
-Mac                      1 hr 56 mins        █████████████████████████   100.00 % 
+Mac                      1 hr 19 mins        █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 17 mins (14.75%)
+⏱ AI Coding Time: 49 mins (62.78%)
 
-✍️ 0 lines written by AI, 7,926 lines written by hand (0.0% AI-written)
+✍️ 0 lines written by AI, 40 lines written by hand (0.0% AI-written)
 
-🔤 26,594 Input Tokens, 493 Output Tokens
+🔤 140,021 Input Tokens, 132,658 Output Tokens
 
-💵 $0.00 Estimated AI Cost This Week
+💵 $23.06 Estimated AI Cost This Week
 
-🧠 2 AI Sessions, 5 AI Prompts
+🧠 6 AI Sessions, 11 AI Prompts
 
+DeepSeek                 0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 Qwen                     0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
 🧑‍💻 Mostly Hands-On — 0.0% of written lines came from AI
-📝 Concise Prompter — average 19 characters per prompt
+📝 Concise Prompter — average 20 characters per prompt
 🔁 Iterative Prompter — average 2 prompts per session
 🔍 Hands-On Reviewer — 100.0% of changed lines were hand-edited
 ```
